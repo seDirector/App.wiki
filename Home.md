@@ -63,7 +63,7 @@ Notes:
 - And also make sure you don't have any session limits enabled in Group Policy for Remote Desktop Services
 - Ideally, you want to port forward the RDP port for TCP and UDP ports, as that is the fastest connection rather than just TCP
 
-## Freezing when opening seDirector
+## Freezing When Opening seDirector
 - Try pinging `google.com`. If you do not get a reply from Google but you get a reply from other websites, put a check on the option in `Tools > Options` that says `Use Baidu instead of Google to check for Internet connectivity`
 
 ## Discord Webhook Not Working
