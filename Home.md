@@ -49,7 +49,7 @@ Have a problem? Post it in the Discord server [#support thread](https://discord.
 ## Most Common Fixes
 - Restart Windows
 - Update Windows to the latest updates
-- Update .NET Framework to the latest (seDirector uses .NET Framework 4.7.2)
+- Update .NET Framework to the latest (seDirector uses [.NET Framework 4.7.2](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net472-offline-installer))
 - Run `sfc /scannow` to ensure no Windows file corruption
 - Run `DISM /Online /Cleanup-Image /RestoreHealth` to ensure the system file health is completely normal
 - Update SourceMod and Metamod
