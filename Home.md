@@ -65,6 +65,7 @@ Have a problem? Post it in the Discord server [#support thread](https://discord.
 
 ## Freezing When Opening seDirector
 - Try pinging `google.com`. If you do not get a reply from Google but you get a reply from other websites, put a check on the option in `Tools > Options` that says `Use Baidu instead of Google to check for Internet connectivity`
+- If you still have issues, create a file in `C:\Program Files\seDirector` with a filename of `no.ping`. This may cause other problems, so only do this as a last resort.
 
 ## Discord Webhook Not Working
 - Try enabling the option in `Tools > Options` that says `Use Discord relay`
