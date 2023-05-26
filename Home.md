@@ -46,7 +46,7 @@ Notes:
 - You must have a user profile running at all times while seDirector is running. If you sign off of the computer, it will close seDirector.
 - You don't have to have an account to use seDirector. Creating an account won't give you any extra features. But if you create an account and sign up for Pro, which is only $5 every other month, you get some extra features like the Discord Bot and an API, and it helps seDirector development!
 
-## Most common fixes
+## Most Common Fixes
 - Restart Windows
 - Update Windows to the latest updates
 - Update .NET Framework to the latest (seDirector uses .NET Framework 4.7.2)
@@ -66,14 +66,14 @@ Notes:
 ## Freezing when opening seDirector
 - Try pinging `google.com`. If you do not get a reply from Google but you get a reply from other websites, put a check on the option in `Tools > Options` that says `Use Baidu instead of Google to check for Internet connectivity`
 
-## Discord webhook not working for Pro/Contributor user
+## Discord Webhook Not Working
 - Try enabling the option in `Tools > Options` that says `Use Discord relay`
 
 ## Check Log Files
 - If you're having a weird bug and don't see anything wrong, look in `C:\Program Files\seDirector` for a file called `sedirector_error.log`. If you see that and there's a recent entry, post that here.
 - Check Event Viewer and search for `seDirector`. If you see any `Error` or `Warning` entries, post them here. `Information` can be ignored.
 
-## Server crashing
+## Server Crashing
 - Make sure your game server is up to date. Temporarily turn on the `Validate update every time` under `Automation` in the server's `Properties` window. Turn it back off when you're done. That will verify every file is the correct file.
 - Try using the options under the `Troubleshooting` menu.
 - If your server runs *without* seDirector (last option in `Troubleshooting` menu), then the issue is **NOT** with seDirector.
