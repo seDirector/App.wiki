@@ -40,7 +40,7 @@ When you start seDirector for the first time, you need to specify 2 things:
 - For CS:GO servers, please read the instructions in the `Automation` tab
 
 # Troubleshooting
-Have a problem? Post it in the Discord server [#support thread](https://discord.com/channels/698527120967729182/1101831896536727672).
+Have a problem? Post it in the Discord server [#support thread](https://sedirector.net/support).
 
 ## Notes
 - You must have a user profile running at all times while seDirector is running. If you sign off of the computer, it will close seDirector.
@@ -71,8 +71,8 @@ Have a problem? Post it in the Discord server [#support thread](https://discord.
 - Try enabling the option in `Tools > Options` that says `Use Discord relay`
 
 ## Check Log Files
-- If you're having a weird bug and don't see anything wrong, look in `C:\Program Files\seDirector` for a file called `sedirector_error.log`. If you see that and there's a recent entry, post that in the [#support channel on Discord](https://discord.com/channels/698527120967729182/1101831896536727672).
-- Check Event Viewer and search for `seDirector`. If you see any `Error` or `Warning` entries, post them in the [#support channel on Discord](https://discord.com/channels/698527120967729182/1101831896536727672). `Information` can be ignored.
+- If you're having a weird bug and don't see anything wrong, look in `C:\Program Files\seDirector` for a file called `sedirector_error.log`. If you see that and there's a recent entry, post that in the [#support channel on Discord](https://sedirector.net/support).
+- Check Event Viewer and search for `seDirector`. If you see any `Error` or `Warning` entries, post them in the [#support channel on Discord](https://sedirector.net/support). `Information` can be ignored.
 
 ## Server Crashing
 - Make sure your game server is up to date. Temporarily turn on the `Validate update every time` under `Automation` in the server's `Properties` window. Turn it back off when you're done. That will verify every file is the correct file.
