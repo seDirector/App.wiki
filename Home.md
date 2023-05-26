@@ -70,8 +70,8 @@ Have a problem? Post it in the Discord server [#support thread](https://discord.
 - Try enabling the option in `Tools > Options` that says `Use Discord relay`
 
 ## Check Log Files
-- If you're having a weird bug and don't see anything wrong, look in `C:\Program Files\seDirector` for a file called `sedirector_error.log`. If you see that and there's a recent entry, post that here.
-- Check Event Viewer and search for `seDirector`. If you see any `Error` or `Warning` entries, post them here. `Information` can be ignored.
+- If you're having a weird bug and don't see anything wrong, look in `C:\Program Files\seDirector` for a file called `sedirector_error.log`. If you see that and there's a recent entry, post that in the [#support channel on Discord](https://discord.com/channels/698527120967729182/1101831896536727672).
+- Check Event Viewer and search for `seDirector`. If you see any `Error` or `Warning` entries, post them in the [#support channel on Discord](https://discord.com/channels/698527120967729182/1101831896536727672). `Information` can be ignored.
 
 ## Server Crashing
 - Make sure your game server is up to date. Temporarily turn on the `Validate update every time` under `Automation` in the server's `Properties` window. Turn it back off when you're done. That will verify every file is the correct file.
