@@ -42,7 +42,7 @@ When you start seDirector for the first time, you need to specify 2 things:
 # Troubleshooting
 Have a problem? Post it in the Discord server [#support thread](https://discord.com/channels/698527120967729182/1101831896536727672).
 
-**Notes:**
+## Notes
 - You must have a user profile running at all times while seDirector is running. If you sign off of the computer, it will close seDirector.
 - You don't have to have an account to use seDirector. Creating an account won't give you any extra features. But if you create an account and sign up for Pro, which is only $5 every other month, you get some extra features like the Discord Bot and an API, and it helps seDirector development!
 
