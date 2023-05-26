@@ -64,7 +64,7 @@ Have a problem? Post it in the Discord server [#support thread](https://discord.
 - Ideally, you want to port forward the RDP port for TCP and UDP ports, as that is the fastest connection rather than just TCP
 
 ## Freezing When Opening seDirector
-- Try pinging `google.com`. If you do not get a reply from Google but you get a reply from other websites, put a check on the option in `Tools > Options` that says `Use Baidu instead of Google to check for Internet connectivity`
+- Try pinging `google.com`. If you do not get a reply from Google but you get a reply from other websites, put a check on the option in `Tools > Options` that says `Use Baidu instead of Google to check for Internet connectivity`.
 - If you still have issues, create a new empty text file in `C:\Program Files\seDirector` with a filename of `no.ping`. This may cause other problems, so only do this as a last resort.
 
 ## Discord Webhook Not Working
