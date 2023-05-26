@@ -27,7 +27,7 @@ When you start seDirector for the first time, you need to specify 2 things:
 
 # Installing Addons
 - Metamod & Sourcemod can be installed in seconds on the `Addons` tab
-- Click the link that says `Does not exist` next to addons IF you it
+- Click the link that says `Does not exist` next to addons
 - Right-click in the `Addons` list area and click `New Add-On`
 - Select the add-on then click `Install/Change`. Metamod must be installed before SourceMod.
 
@@ -39,13 +39,13 @@ When you start seDirector for the first time, you need to specify 2 things:
 - For CS:GO servers, please read the instructions in the `Automation` tab
 
 # Troubleshooting
-Have a problem? Post it in this #support thread.
+Have a problem? Post it in the Discord server [#support thread](https://discord.com/channels/698527120967729182/1101831896536727672).
 
 **Notes:**
 - You must have a user profile running at all times while seDirector is running. If you sign off of the computer, it will close seDirector.
 - You don't have to have an account to use seDirector. Creating an account won't give you any extra features. But if you create an account and sign up for Pro, which is only $5 every other month, you get some extra features like the Discord Bot and an API, and it helps seDirector development!
 
-**These are the fixes, in order, that fix MOST issues: **
+**These are the fixes, in order, that fix MOST issues:**
 - Restart Windows
 - Update Windows to the latest updates
 - Update .NET Framework to the latest (seDirector uses .NET Framework 4.7.2)
