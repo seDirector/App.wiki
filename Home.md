@@ -87,7 +87,7 @@ Have a problem? Post it in the Discord server [#support thread](https://sedirect
 - When you right-click on a server and go to `Show/Hide`, that will show you the `server console` of the game server. If you go to console while in-game, that's the `in-game console`. Some commands will only work in the server console, and some commands will only work in the in-game console. For example, `meta version` will check if Metamod is loaded and its version, `sm plugins` will check which SourceMod plugins are loaded, etc. Those commands won't work in-game, unless you use `rcon`. Conversely, `sm_admin`  will only work in-game since it displays the admin menu of SourceMod.
 - When installing SourceMod for the first time, you will need to configure your admins, otherwise it will say "You do not have access to this command". When it comes to SourceMod, the SourceMod Wiki is helpful https://bit.ly/sourcemod-admins as well as the SourceMod forums https://forums.alliedmods.net
 
-# Troubleshoot using the process of elimination
+## Troubleshoot using the process of elimination
 - One of the best ways to troubleshoot a problem is through the process of elimination: eliminate variables one-by-one until the problem no longer occurs
 - Right-click on the server and go to `Troubleshoot` and you will see several options; if you can't figure out the problem with your game server, try one of those options
 - Although seDirector helps you manage Source-engine game servers, we are not the developers of Source-engine or `srcds.exe`, so assistance on here is usually limited seDirector-related questions
