@@ -39,6 +39,11 @@ When you start seDirector for the first time, you need to specify 2 things:
 - For Garry's Mod, simply install the plugin, no addon is required
 - For CS:GO servers, please read the instructions in the `Automation` tab
 
+# New to game server administration?
+- We recommend following a dedicated server tutorial before you begin so you understand the basics of how to manage a game server. This includes things like configuring `server.cfg`, server hostname, port forwarding, making the server publicly accessible, etc. Here's an example tutorial: https://bit.ly/dedicated-server-tutorial (you can skip the parts that seDirector handles automatically like obtaining server files and creating bat files)
+- When you right-click on a server and go to `Show/Hide`, that will show you the `server console` of the game server. If you go to console while in-game, that's the `in-game console`. Some commands will only work in the server console, and some commands will only work in the in-game console. For example, `meta version` will check if Metamod is loaded and its version, `sm plugins` will check which SourceMod plugins are loaded, etc. Those commands won't work in-game, unless you use `rcon`. Conversely, `sm_admin`  will only work in-game since it displays the admin menu of SourceMod.
+- When installing SourceMod for the first time, you will need to configure your admins, otherwise it will say "You do not have access to this command". When it comes to SourceMod, the SourceMod Wiki is helpful https://bit.ly/sourcemod-admins as well as the SourceMod forums https://forums.alliedmods.net
+
 # Troubleshooting
 Have a problem? Post it in the Discord server [#support thread](https://sedirector.net/support).
 
@@ -81,11 +86,6 @@ Have a problem? Post it in the Discord server [#support thread](https://sedirect
 - **Note:** seDirector does not make `srcds.exe`, any other games, or SourceMod/Metamod, we just provide the software to make it easy to manage your game server. :blush:
 - If your server works without addons, the problem is within one of the addons itself like SourceMod/Metamod. Most of the time when a server crashes it is due to a SourceMod plugin, or SourceMod/Metamod needing to be updated to a newer version.
 - Temporarily move your SourceMod plugins to another folder and run the server. If your server doesn't crash, it's a plugin issue. Look in your server's window for any indicator of the crash, and/or move plugins back one-by-one until the crash occurs and you identify which plugin it is. Try reaching out to the plugin developer on the AlliedMods forum https://forums.alliedmods.net.
-
-## New to game server administration?
-- We recommend following a dedicated server tutorial before you begin so you understand the basics of how to manage a game server. This includes things like configuring `server.cfg`, server hostname, port forwarding, making the server publicly accessible, etc. Here's an example tutorial: https://bit.ly/dedicated-server-tutorial (you can skip the parts that seDirector handles automatically like obtaining server files and creating bat files)
-- When you right-click on a server and go to `Show/Hide`, that will show you the `server console` of the game server. If you go to console while in-game, that's the `in-game console`. Some commands will only work in the server console, and some commands will only work in the in-game console. For example, `meta version` will check if Metamod is loaded and its version, `sm plugins` will check which SourceMod plugins are loaded, etc. Those commands won't work in-game, unless you use `rcon`. Conversely, `sm_admin`  will only work in-game since it displays the admin menu of SourceMod.
-- When installing SourceMod for the first time, you will need to configure your admins, otherwise it will say "You do not have access to this command". When it comes to SourceMod, the SourceMod Wiki is helpful https://bit.ly/sourcemod-admins as well as the SourceMod forums https://forums.alliedmods.net
 
 ## Troubleshoot using the process of elimination
 - One of the best ways to troubleshoot a problem is through the process of elimination: eliminate variables one-by-one until the problem no longer occurs
