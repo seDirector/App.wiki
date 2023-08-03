@@ -93,7 +93,7 @@ Have a problem? Post it in the Discord server [#support thread](https://sedirect
 - Although seDirector helps you manage Source-engine game servers, we are not the developers of Source-engine or `srcds.exe`, so assistance on here is usually limited seDirector-related questions
 - If you have an issue with your game server, please right-click on the server and go to  `Troubleshoot > Run server without seDirector`
 - If you still have the **same** problem *after* running that, then the problem is **not** with seDirector. If that's the case, then although some of the community members may join in to help assist, the problem is technically unrelated to seDirector itself, and you may find a quicker answer on the SourceMod forum https://forums.alliedmods.net, Reddit, or other forum sites
-- If the problem only occurs with seDirector, please report the bug in #report-bugs and/or create an [Issue report](https://sedirector.net/bugs).
+- If the problem only occurs with seDirector, please see the Reporting Bugs section.
 
 # Reporting Bugs
 Please make sure you read the Troubleshooting section *first*. You can report bugs under the [Issues](https://sedirector.net/bugs) tab.
