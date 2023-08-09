@@ -63,7 +63,7 @@ Have a problem? Post it in the Discord server [#support thread](https://sedirect
 
 ## Players/Map Not Updating
 - Make sure you have the seDirector plugin installed, as it it required for this feature to work.
-- Check the server properties ➡️ Automation tab.
+- Check the server properties > Automation tab.
 
 ## RDP / Freezing Issues
 - Try the above first
