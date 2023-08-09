@@ -1,4 +1,3 @@
-
 # Info
 
 **seDirector** is a game server management application with a focus on Source Engine based games.
@@ -8,6 +7,8 @@
 The easiest way to get started is to [watch the tutorial](https://www.youtube.com/watch?v=zFLENrrFGXs) on YouTube.
 
 Our [Discord server](https://sedirector.net/discord) is where most everything is discussed.
+
+# Supported Games
 
 # Getting Started
 
@@ -59,6 +60,10 @@ Have a problem? Post it in the Discord server [#support thread](https://sedirect
 - Run `DISM /Online /Cleanup-Image /RestoreHealth` to ensure the system file health is completely normal
 - Update SourceMod and Metamod
 - Update the SourceMod plugins
+
+## Players/Map Not Updating
+- Make sure you have the seDirector plugin installed, as it it required for this feature to work.
+- Check the server properties -> Automation tab.
 
 ## RDP / Freezing Issues
 - Try the above first
