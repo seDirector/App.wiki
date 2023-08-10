@@ -8,6 +8,10 @@ The easiest way to get started is to [watch the tutorial](https://www.youtube.co
 
 Our [Discord server](https://sedirector.net/discord) is where most everything is discussed.
 
+# Notes
+- You must have a user profile running at all times while seDirector is running. If you sign off of the computer, it will close seDirector.
+- You don't have to have an account to use seDirector. Creating an account won't give you any extra features. But if you create an account and sign up for Pro, which is only $5 every other month, you get some extra features like the Discord Bot and an API, and it helps seDirector development!
+
 # Supported Games
 Right now, the following games are supported. In Q4 2023 we plan on releasing [game server templates](https://github.com/seDirector/App/issues/62) which will enable you to host any game. No additional games will become supported until game server templates are released.
 
@@ -70,10 +74,6 @@ When you start seDirector for the first time, you need to specify 2 things:
 - When installing SourceMod for the first time, you will need to configure your admins, otherwise it will say "You do not have access to this command". When it comes to SourceMod, the SourceMod Wiki is helpful https://bit.ly/sourcemod-admins as well as the SourceMod forums https://forums.alliedmods.net
 
 # Troubleshooting
-
-## Notes
-- You must have a user profile running at all times while seDirector is running. If you sign off of the computer, it will close seDirector.
-- You don't have to have an account to use seDirector. Creating an account won't give you any extra features. But if you create an account and sign up for Pro, which is only $5 every other month, you get some extra features like the Discord Bot and an API, and it helps seDirector development!
 
 ## Most Common Fixes
 - Restart Windows
