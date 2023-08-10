@@ -9,6 +9,29 @@ The easiest way to get started is to [watch the tutorial](https://www.youtube.co
 Our [Discord server](https://sedirector.net/discord) is where most everything is discussed.
 
 # Supported Games
+Right now, the following games are supported. In Q4 2023 we plan on releasing [game server templates](https://github.com/seDirector/App/issues/62) which will enable you to host any game. No additional games will become supported until game server templates are released.
+
+<details><summary>List of supported games</summary>
+
+- Age of Chivalry
+- Alien Swarm
+- Alien Swarm: Reactive Drop
+- Counter-Strike: Global Offensive
+- Counter-Strike: Source
+- Day of Defeat: Source
+- D.I.P.R.I.P. Warm Up
+- Garry's Mod
+- Half-Life 2: Deathmatch
+- Dota 2
+- Insurgency
+- Left 4 Dead
+- Left 4 Dead 2
+- No More Room in Hell
+- Synergy
+- Team Fortress 2
+- Team Fortress 2 Classic
+- Zombie Panic! Source
+</details>
 
 # Getting Started
 
