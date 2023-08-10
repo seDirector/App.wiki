@@ -4,8 +4,6 @@
 
 [Our website](https://sedirector.net) contains all-things-seDirector.
 
-The easiest way to get started is to [watch the tutorial](https://www.youtube.com/watch?v=zFLENrrFGXs) on YouTube.
-
 Our [Discord server](https://sedirector.net/discord) is where most everything is discussed.
 
 # Notes
@@ -39,6 +37,8 @@ Right now, the following games are supported. In Q4 2023 we plan on releasing [g
 </details>
 
 # Getting Started
+
+The easiest way to get started is to [watch the tutorial](https://www.youtube.com/watch?v=zFLENrrFGXs) on YouTube.
 
 When you start seDirector for the first time, you need to specify 2 things:
 - **Default Directory to Browse**
