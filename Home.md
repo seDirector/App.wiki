@@ -70,7 +70,6 @@ When you start seDirector for the first time, you need to specify 2 things:
 - When installing SourceMod for the first time, you will need to configure your admins, otherwise it will say "You do not have access to this command". When it comes to SourceMod, the SourceMod Wiki is helpful https://bit.ly/sourcemod-admins as well as the SourceMod forums https://forums.alliedmods.net
 
 # Troubleshooting
-Have a problem? Post it in the Discord server [#support thread](https://sedirector.net/support).
 
 ## Notes
 - You must have a user profile running at all times while seDirector is running. If you sign off of the computer, it will close seDirector.
@@ -124,5 +123,7 @@ Have a problem? Post it in the Discord server [#support thread](https://sedirect
 - If you still have the **same** problem *after* running that, then the problem is **not** with seDirector. If that's the case, then although some of the community members may join in to help assist, the problem is technically unrelated to seDirector itself, and you may find a quicker answer on the SourceMod forum https://forums.alliedmods.net, Reddit, or other forum sites
 - If the problem only occurs with seDirector, please see the [Reporting Bugs](#reporting-bugs) section.
 
-# Reporting Bugs
-Please make sure you read the [Troubleshooting](#troubleshooting) section *first*. You can report bugs under the [Issues](https://sedirector.net/bugs) tab.
+# Support / Reporting Bugs
+Please use the [#support](https://sedirector.net/support) channel on our Discord server to first to make sure the bug is happening for others. If everyone else is experiencing the same issue then please report it here in [#report-bugs](https://sedirector.net/bugs).
+
+**Bug tracker:** https://sedirector.net/bugtracker
