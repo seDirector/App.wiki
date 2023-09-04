@@ -34,16 +34,14 @@ Here's a basic structure of a server's data:
 
 === 1. Retrieve All Servers
 
-* Endpoint: 
-  GET `http://[IP]:10447/api/servers?apikey=[YourApiKey]`
+* `http://[IP]:10447/api/servers?apikey=[YourApiKey]`
 
 * Expected Response: 
   - A list of all servers and their details.
 
 === 2. Start a Server
 
-* Endpoint: 
-  POST `http://[IP]:10447/api/servers/start/[ServerID]?apikey=[YourApiKey]`
+* `http://[IP]:10447/api/servers/start/[ServerID]?apikey=[YourApiKey]`
 
 * Parameters: 
   - Replace `[ServerID]` with the ID of the server you intend to start.
@@ -53,8 +51,7 @@ Here's a basic structure of a server's data:
 
 === 3. Stop a Server
 
-* Endpoint: 
-  POST `http://[IP]:10447/api/servers/stop/[ServerID]?apikey=[YourApiKey]`
+* `http://[IP]:10447/api/servers/stop/[ServerID]?apikey=[YourApiKey]`
 
 * Parameters: 
   - Replace `[ServerID]` with the ID of the server you intend to stop.
@@ -64,8 +61,7 @@ Here's a basic structure of a server's data:
 
 === 4. Restart a Server
 
-* Endpoint: 
-  POST `http://[IP]:10447/api/servers/restart/[ServerID]?apikey=[YourApiKey]`
+* `http://[IP]:10447/api/servers/restart/[ServerID]?apikey=[YourApiKey]`
 
 * Parameters: 
   - Replace `[ServerID]` with the ID of the server you intend to restart.
@@ -75,16 +71,14 @@ Here's a basic structure of a server's data:
 
 === 5. Start All Servers
 
-* Endpoint: 
-  POST `http://[IP]:10447/api/servers/start/all?apikey=[YourApiKey]`
+* `http://[IP]:10447/api/servers/start/all?apikey=[YourApiKey]`
 
 * Expected Response: 
   - Confirmation that all servers have started.
 
 === 6. Stop All Servers
 
-* Endpoint: 
-  POST `http://[IP]:10447/api/servers/stop/all?apikey=[YourApiKey]`
+* `http://[IP]:10447/api/servers/stop/all?apikey=[YourApiKey]`
 
 * Expected Response: 
   - Confirmation that all servers have stopped.
