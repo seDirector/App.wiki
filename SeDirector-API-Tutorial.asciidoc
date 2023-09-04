@@ -27,6 +27,7 @@ Here's a basic structure of a server's data:
   "currentMap": "de_dust2",
   "game": "Counter-Strike: Source"
 }
+
 -----------------------------------------------------
 
 == API Endpoints
