@@ -72,9 +72,9 @@ When you start seDirector for the first time, you need to specify 2 things:
 - When installing SourceMod for the first time, you will need to configure your admins, otherwise it will say "You do not have access to this command". When it comes to SourceMod, the SourceMod Wiki is helpful https://bit.ly/sourcemod-admins as well as the SourceMod forums https://forums.alliedmods.net
 - You must have a user profile running at all times while seDirector is running. If you sign off of the computer, it will close seDirector.
 
-# SeDirector API Tutorial
+# seDirector API Tutorial
 
-Welcome to the SeDirector Game Server Management API tutorial! This guide will walk you through various endpoints and how to use them.
+Welcome to the seDirector Game Server Management API tutorial! This guide will walk you through various endpoints and how to use them.
 
 ### Prerequisites
 
@@ -157,7 +157,7 @@ To view JSON data in a more readable format in your browser, consider using thes
 
 ### Conclusion
 
-With this tutorial, you should have a clear understanding of how to manage game servers using the SeDirector Game Server Management API. Always ensure your API key remains confidential and isn't exposed to the public.
+With this tutorial, you should have a clear understanding of how to manage game servers using the seDirector Game Server Management API. Always ensure your API key remains confidential and isn't exposed to the public.
 
 # Troubleshooting
 
