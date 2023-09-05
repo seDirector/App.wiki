@@ -1,21 +1,19 @@
-= SeDirector Game Server Management API Tutorial
+# SeDirector Game Server Management API Tutorial
 
 Welcome to the SeDirector Game Server Management API tutorial! This guide will walk you through various endpoints and how to use them.
 
-== Prerequisites
+## Prerequisites
 
-* *API Key*: 
+- **API Key**: 
   - You'll need an API key for authentication for all endpoint requests.
-
-* *Base URL*: 
+- **Base URL**: 
   - The base URL for all requests is `http://[IP]:10447/api/servers`.
 
-== Understanding Server Data
+## Understanding Server Data
 
 Here's a basic structure of a server's data:
 
-[source, json]
------------------------------------------------------
+```json
 {
   "id": 0,
   "name": "Your GameServer Name",
@@ -27,72 +25,62 @@ Here's a basic structure of a server's data:
   "currentMap": "de_dust2",
   "game": "Counter-Strike: Source"
 }
+```
 
------------------------------------------------------
+## API Endpoints
 
-== API Endpoints
+### 1. Retrieve All Servers
 
-=== 1. Retrieve All Servers
-
-* `http://[IP]:10447/api/servers?apikey=[YourApiKey]`
-
-* Expected Response: 
+- Endpoint: `http://[IP]:10447/api/servers?apikey=[YourApiKey]`
+- Expected Response: 
   - A list of all servers and their details.
 
-=== 2. Start a Server
+### 2. Start a Server
 
-* `http://[IP]:10447/api/servers/start/[ServerID]?apikey=[YourApiKey]`
-
-* Parameters: 
+- Endpoint: `http://[IP]:10447/api/servers/start/[ServerID]?apikey=[YourApiKey]`
+- Parameters: 
   - Replace `[ServerID]` with the ID of the server you intend to start.
-
-* Expected Response: 
+- Expected Response: 
   - Confirmation that the server has started.
 
-=== 3. Stop a Server
+### 3. Stop a Server
 
-* `http://[IP]:10447/api/servers/stop/[ServerID]?apikey=[YourApiKey]`
-
-* Parameters: 
+- Endpoint: `http://[IP]:10447/api/servers/stop/[ServerID]?apikey=[YourApiKey]`
+- Parameters: 
   - Replace `[ServerID]` with the ID of the server you intend to stop.
-
-* Expected Response: 
+- Expected Response: 
   - Confirmation that the server has stopped.
 
-=== 4. Restart a Server
+### 4. Restart a Server
 
-* `http://[IP]:10447/api/servers/restart/[ServerID]?apikey=[YourApiKey]`
-
-* Parameters: 
+- Endpoint: `http://[IP]:10447/api/servers/restart/[ServerID]?apikey=[YourApiKey]`
+- Parameters: 
   - Replace `[ServerID]` with the ID of the server you intend to restart.
-
-* Expected Response: 
+- Expected Response: 
   - Confirmation that the server has restarted.
 
-=== 5. Start All Servers
+### 5. Start All Servers
 
-* `http://[IP]:10447/api/servers/start/all?apikey=[YourApiKey]`
-
-* Expected Response: 
+- Endpoint: `http://[IP]:10447/api/servers/start/all?apikey=[YourApiKey]`
+- Expected Response: 
   - Confirmation that all servers have started.
 
-=== 6. Stop All Servers
+### 6. Stop All Servers
 
-* `http://[IP]:10447/api/servers/stop/all?apikey=[YourApiKey]`
-
-* Expected Response: 
+- Endpoint: `http://[IP]:10447/api/servers/stop/all?apikey=[YourApiKey]`
+- Expected Response: 
   - Confirmation that all servers have stopped.
 
-== JSON Visualization Extensions
+## JSON Visualization Extensions
 
 To view JSON data in a more readable format in your browser, consider using these extensions:
 
-* *For Google Chrome*: 
-  - JSONView (https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc)
+- **For Google Chrome**: 
+  - https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc[JSONView]
+  
+- **For Mozilla Firefox**: 
+  - https://addons.mozilla.org/en-US/firefox/addon/jsonview/[JSONView]
 
-* *For Mozilla Firefox*: 
-  - JSONView (https://addons.mozilla.org/en-US/firefox/addon/jsonview/)
-
-== Conclusion
+## Conclusion
 
 With this tutorial, you should have a clear understanding of how to manage game servers using the SeDirector Game Server Management API. Always ensure your API key remains confidential and isn't exposed to the public.
