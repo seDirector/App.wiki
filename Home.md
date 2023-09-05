@@ -150,10 +150,10 @@ Here's a basic structure of a server's data:
 To view JSON data in a more readable format in your browser, consider using these extensions:
 
 - **For Google Chrome**: 
-  - https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc[JSONView]
+  - [JSONView](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc)
   
 - **For Mozilla Firefox**: 
-  - https://addons.mozilla.org/en-US/firefox/addon/jsonview/[JSONView]
+  - [JSONView](https://addons.mozilla.org/en-US/firefox/addon/jsonview/)
 
 ### Conclusion
 
