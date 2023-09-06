@@ -125,3 +125,6 @@ When you start seDirector for the first time, you need to specify 2 things:
 Please use the [#support](https://sedirector.net/support) channel on our Discord server to first to make sure the bug is happening for others. If everyone else is experiencing the same issue then please report it here in [#report-bugs](https://sedirector.net/bugs).
 
 **Bug tracker:** https://sedirector.net/bugtracker
+
+# API Tutorial
+See the API Tutorial on [this page](https://github.com/seDirector/App/wiki/API-Tutorial).
