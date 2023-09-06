@@ -1,13 +1,13 @@
 This guide will walk you through various endpoints and how to use them.
 
-### Prerequisites
+# Prerequisites
 
 - **API Key**: 
   - You'll need an API key for authentication for all endpoint requests.
 - **Base URL**: 
   - The base URL for all requests is `http://[IP]:10447/api/servers`.
 
-### Understanding Server Data
+# Understanding Server Data
 
 Here's a basic structure of a server's data:
 
@@ -25,15 +25,15 @@ Here's a basic structure of a server's data:
 }
 ```
 
-### API Endpoints
+# API Endpoints
 
-### 1. Retrieve All Servers
+# 1. Retrieve All Servers
 
 - Endpoint: `http://[IP]:10447/api/servers?apikey=[YourApiKey]`
 - Expected Response: 
   - A list of all servers and their details.
 
-### 2. Start a Server
+# 2. Start a Server
 
 - Endpoint: `http://[IP]:10447/api/servers/start/[ServerID]?apikey=[YourApiKey]`
 - Parameters: 
@@ -41,7 +41,7 @@ Here's a basic structure of a server's data:
 - Expected Response: 
   - Confirmation that the server has started.
 
-### 3. Stop a Server
+# 3. Stop a Server
 
 - Endpoint: `http://[IP]:10447/api/servers/stop/[ServerID]?apikey=[YourApiKey]`
 - Parameters: 
@@ -49,7 +49,7 @@ Here's a basic structure of a server's data:
 - Expected Response: 
   - Confirmation that the server has stopped.
 
-### 4. Restart a Server
+# 4. Restart a Server
 
 - Endpoint: `http://[IP]:10447/api/servers/restart/[ServerID]?apikey=[YourApiKey]`
 - Parameters: 
@@ -57,19 +57,19 @@ Here's a basic structure of a server's data:
 - Expected Response: 
   - Confirmation that the server has restarted.
 
-### 5. Start All Servers
+# 5. Start All Servers
 
 - Endpoint: `http://[IP]:10447/api/servers/start/all?apikey=[YourApiKey]`
 - Expected Response: 
   - Confirmation that all servers have started.
 
-### 6. Stop All Servers
+# 6. Stop All Servers
 
 - Endpoint: `http://[IP]:10447/api/servers/stop/all?apikey=[YourApiKey]`
 - Expected Response: 
   - Confirmation that all servers have stopped.
 
-### JSON Visualization Extensions
+# JSON Visualization Extensions
 
 To view JSON data in a more readable format in your browser, consider using these extensions:
 
@@ -79,6 +79,6 @@ To view JSON data in a more readable format in your browser, consider using thes
 - **For Mozilla Firefox**: 
   - [JSONView](https://addons.mozilla.org/en-US/firefox/addon/jsonview/)
 
-### Conclusion
+# Conclusion
 
 With this tutorial, you should have a clear understanding of how to manage game servers using the seDirector Game Server Management API. Always ensure your API key remains confidential and isn't exposed to the public.
