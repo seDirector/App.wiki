@@ -1,0 +1,53 @@
+# Troubleshooting
+
+## Most Common Fixes
+- Restart Windows
+- Update Windows to the latest updates
+- Update .NET Framework to the latest (seDirector uses [.NET Framework 4.7.2](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net472-offline-installer))
+- Run `sfc /scannow` to ensure no Windows file corruption
+- Run `DISM /Online /Cleanup-Image /RestoreHealth` to ensure the system file health is completely normal
+- Update SourceMod and Metamod
+- Update the SourceMod plugins
+
+## Players/Map Not Updating
+- Make sure you have the seDirector plugin installed, as it it required for this feature to work.
+- Check the server properties > Automation tab.
+
+## RDP / Freezing Issues
+- Try the above first
+- Log into Windows locally, whether by having the computer automatically log in and locking, or by using a direct remote access program like TeamViewer (non-RDP)
+- In the past, RDP has had a bug where if you restart the computer, then log in to RDP, seDirector may freeze, but if you have the computer log in automatically, or if you log in through TeamViewer **first**, and then log in through RDP after you've already logged into the user profile, seDirector doesn't freeze. This is due to some glitch in the way RDP works. We haven't seen this happen in years, but it may still affect some computers.
+- You may try disabling WDDM graphics display driver for Remote Desktop Connection` through [Group Policy](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.TerminalServer::TS_SERVER_WDDM_GRAPHICS_DRIVER) or the [registry](https://community.spiceworks.com/topic/2318824-windows-10-v21h1-and-rdp-wddm-bug).
+- And also make sure you don't have any session limits enabled in Group Policy for Remote Desktop Services
+- Ideally, you want to port forward the RDP port for TCP and UDP ports, as that is the fastest connection rather than just TCP
+
+## Freezing When Opening seDirector
+- Try pinging `google.com`. If you do not get a reply from Google but you get a reply from other websites, put a check on the option in `Tools > Options` that says `Use Baidu instead of Google to check for Internet connectivity`.
+- If you still have issues, create a new empty text file in `C:\Program Files\seDirector` with a filename of `no.ping`. This may cause other problems, so only do this as a last resort.
+
+## Discord Webhook Not Working
+- Try enabling the option in `Tools > Options` that says `Use Discord relay`
+
+## Check Log Files
+- If you're having a weird bug and don't see anything wrong, look in `C:\Program Files\seDirector` for a file called `sedirector_error.log`. If you see that and there's a recent entry, post that in the [#support channel on Discord](https://sedirector.net/support).
+- Check Event Viewer and search for `seDirector`. If you see any `Error` or `Warning` entries, post them in the [#support channel on Discord](https://sedirector.net/support). `Information` can be ignored.
+
+## Server Crashing
+- Make sure your game server is up to date. Temporarily turn on the `Validate update every time` under `Automation` in the server's `Properties` window. Turn it back off when you're done. That will verify every file is the correct file.
+- Try using the options under the `Troubleshooting` menu.
+- If your server runs *without* seDirector (last option in `Troubleshooting` menu), then the issue is **NOT** with seDirector.
+- **Note:** seDirector does not make `srcds.exe`, any other games, or SourceMod/Metamod, we just provide the software to make it easy to manage your game server. :blush:
+- If your server works without addons, the problem is within one of the addons itself like SourceMod/Metamod. Most of the time when a server crashes it is due to a SourceMod plugin, or SourceMod/Metamod needing to be updated to a newer version.
+- Temporarily move your SourceMod plugins to another folder and run the server. If your server doesn't crash, it's a plugin issue. Look in your server's window for any indicator of the crash, and/or move plugins back one-by-one until the crash occurs and you identify which plugin it is. Try reaching out to the plugin developer on the AlliedMods forum https://forums.alliedmods.net.
+
+## Troubleshoot using the process of elimination
+- One of the best ways to troubleshoot a problem is through the process of elimination: eliminate variables one-by-one until the problem no longer occurs
+- Right-click on the server and go to `Troubleshoot` and you will see several options; if you can't figure out the problem with your game server, try one of those options
+- Although seDirector helps you manage Source-engine game servers, we are not the developers of Source-engine or `srcds.exe`, so assistance on here is usually limited seDirector-related questions
+- If you have an issue with your game server, please right-click on the server and go to  `Troubleshoot > Run server without seDirector`
+- If you still have the **same** problem *after* running that, then the problem is **not** with seDirector. If that's the case, then although some of the community members may join in to help assist, the problem is technically unrelated to seDirector itself, and you may find a quicker answer on the SourceMod forum https://forums.alliedmods.net, Reddit, or other forum sites
+
+# Support / Reporting Bugs
+Please use the [#support](https://sedirector.net/support) channel on our Discord server to first to make sure the bug is happening for others. If everyone else is experiencing the same issue then please report it here in [#report-bugs](https://sedirector.net/bugs).
+
+**Bug tracker:** https://sedirector.net/bugtracker
