@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Most Common Fixes
 - Restart Windows
 - Update Windows to the latest updates
