@@ -1,4 +1,4 @@
-Welcome to the seDirector Game Server Management API tutorial! This guide will walk you through various endpoints and how to use them.
+This guide will walk you through various endpoints and how to use them.
 
 ### Prerequisites
 
