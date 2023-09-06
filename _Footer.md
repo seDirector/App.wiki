@@ -1,0 +1,1 @@
+Visit our [Discord channel](https://sedirector.net/discord) if you haven't already!
