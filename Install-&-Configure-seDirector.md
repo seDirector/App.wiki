@@ -13,7 +13,7 @@ In this tutorial we will explain how to install and configure **seDirector**.
 
 </details>
 
-**.Net Framework**
+**.NET Framework**
    <details><summary>List of needed .Net Framework installs</summary>
 
 - [V3.5](https://download.microsoft.com/download/7/0/3/703455ee-a747-4cc8-bd3e-98a615c3aedb/dotNetFx35setup.exe) 
