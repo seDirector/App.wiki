@@ -18,7 +18,7 @@ Not compatible with Windows 8, Server 2012, or lower.
 ## .NET Framework
 - [V4.7.2](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net472-web-installer) (will be installed automatically with the seDirector setup EXE)
 
-**seDirector's Latest Version**
+## Latest Version
 
  - [Get it here](https://sedirector.net/download) (downloads directly the latest version of **seDirector** from our [website](https://sedirector.net).)
 
