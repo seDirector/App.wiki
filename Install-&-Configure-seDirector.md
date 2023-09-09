@@ -8,14 +8,14 @@ There is a video we made a few years ago [here](https://youtu.be/zFLENrrFGXs), b
 
 # Prerequisites - Requirements
 
-**Operating Systems**
+## Operating Systems
 - Windows 10
 - Windows 11
 - Windows Server 2016/2019/2022
 
 Not compatible with Windows 8, Server 2012, or lower.
 
-**.NET Framework**
+## .NET Framework
 - [V4.7.2](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net472-web-installer)
 
 **seDirector's Latest Version**
