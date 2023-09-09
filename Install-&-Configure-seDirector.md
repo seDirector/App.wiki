@@ -14,14 +14,7 @@ In this tutorial we will explain how to install and configure **seDirector**.
 </details>
 
 **.NET Framework**
-   <details><summary>List of needed .NET Framework installs</summary>
-
-- [V3.5](https://download.microsoft.com/download/7/0/3/703455ee-a747-4cc8-bd3e-98a615c3aedb/dotNetFx35setup.exe) 
-- [V4.5](https://download.microsoft.com/download/B/A/4/BA4A7E71-2906-4B2D-A0E1-80CF16844F5F/dotNetFx45_Full_setup.exe)
 - [V4.7.2](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net472-web-installer)
-- [V4.8](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-web-installer)
-
-</details>
 
 **seDirector's Latest Version**
 
