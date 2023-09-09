@@ -1,4 +1,3 @@
-# Pro Edition
 seDirector is a free product, but if you want to help support development and want to additional features, consider signing up for the Pro edition.
 
 We currently only charge $5 every other month for the Pro edition.
