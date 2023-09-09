@@ -6,7 +6,7 @@ In this tutorial we will explain how to install and configure **seDirector**.
 
 There is a video we made a few years ago [here](https://youtu.be/zFLENrrFGXs), but the info in this Wiki is the latest information.
 
-# Prerequisites - Requirements
+# System Requirements / Prerequisites
 
 ## Operating Systems
 - Windows 10
