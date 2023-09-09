@@ -2,16 +2,18 @@
 
 In this tutorial we will explain how to install and configure **seDirector**.
 
+# Video
+
+There is a video we made a few years ago [here](https://youtu.be/zFLENrrFGXs), but the info in this Wiki is the latest information.
+
 # Prerequisites - Requirements
 
-**Windows**
-  <details><summary>List of supported operating systems</summary>
-
+**Operating Systems**
 - Windows 10
 - Windows 11
 - Windows Server 2016/2019/2022
 
-</details>
+Not compatible with Windows 8, Server 2012, or lower.
 
 **.NET Framework**
 - [V4.7.2](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net472-web-installer)
