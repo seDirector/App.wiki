@@ -94,6 +94,8 @@ A little explanation of the boxes and data to fill.
 
 **Steam Login**
 
+Steam login is optional. Most games will update without having to login, but some games require a login. If you try to update a game and it fails for some reason, add your credentials.
+
 - Username = The username of your Steam account (Open steam Library or Store if installed, click on your Gamertag and look at Account details).
 
 ![image](https://github.com/DAYBR3AK1999/seDirector/assets/44482339/faa8b71e-d340-4aff-a27d-71ef48ff58b8)
