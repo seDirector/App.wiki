@@ -171,6 +171,6 @@ CONGRATULATIONS!
 You just fully installed and configured seDirector.
 
 # Pro Edition
-seDirector is a free product, but if you want to help support development and want to additional features, consider signing up for the Pro edition.
+seDirector is a free product, but if you want to help support development and want to additional features, consider signing up for the [Pro edition](https://github.com/seDirector/App/wiki/Pro-Edition).
 
 ![image](https://github.com/seDirector/App/assets/49938263/34c096e8-5dd2-470c-9512-0ecf0436ee03)
