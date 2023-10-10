@@ -92,7 +92,7 @@ A little explanation of the boxes and data to fill.
 
 - SteamCMD Location = This will be the Directory where SteamCMD is located in.
 
-#Steam Login
+## Steam Login
 
 Steam login is optional. Most games will update without having to login, but some games require a login. If you try to update a game and it fails for some reason, add your credentials. 
 We recommend to disable the "Enter Steam Guard Code at each logon", because automatic updates and server creation will not work for the following games (Alien Swarm, Counter-Strike: 2 & Dota 2).
