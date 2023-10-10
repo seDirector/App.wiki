@@ -103,7 +103,7 @@ We recommend to disable the "Enter Steam Guard Code at each logon", because auto
 
 - Password = Your Steam account password (If SteamGuard is being used a Window will open asking to enter the SteamGuard Code).
 
-**API**
+## API
 
 - API Key = Will be needed to use some API functions (Click [HERE](https://github.com/seDirector/App/wiki/API-Tutorial) for the Tutorial on API usage).
 
