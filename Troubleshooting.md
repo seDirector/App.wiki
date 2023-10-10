@@ -1,3 +1,12 @@
+# Troubleshoot using the process of elimination
+- One of the best ways to troubleshoot a problem is through the process of elimination.
+- Start with the **most basic requirements**, then add a single level of complexity from there. Stop once you can reproduce the problem. Then you know where to troubleshoot further.
+- Often times the error will be in your log files or listed on the server console screen. Just look through the text for any issues.
+- Although seDirector helps you manage Source-engine game servers, we are not the developers of Source Engine or `srcds.exe`.
+- Right-click on the server and go to `Troubleshoot` and you will see several options; if you can't figure out the problem with your game server, try one of those options.
+- If you have an issue with your game server, please right-click on the server and go to  `Troubleshoot > Run server without seDirector`
+- **For any problem:** If you still have the **same** problem when performing the task outside of seDirector, then the problem is **not** with seDirector. If that's the case, then although some of the community members may join in to help assist, the problem is technically unrelated to seDirector itself, and you may find a quicker answer on the [SourceMod forum](https://forums.alliedmods.net), Reddit, or other forum sites.
+
 # Most Common Fixes
 - Restart Windows
 - Update Windows to the latest updates
@@ -37,13 +46,6 @@
 - **Note:** seDirector does not make `srcds.exe`, any other games, or SourceMod/Metamod, we just provide the software to make it easy to manage your game server. :blush:
 - If your server works without addons, the problem is within one of the addons itself like SourceMod/Metamod. Most of the time when a server crashes it is due to a SourceMod plugin, or SourceMod/Metamod needing to be updated to a newer version.
 - Temporarily move your SourceMod plugins to another folder and run the server. If your server doesn't crash, it's a plugin issue. Look in your server's window for any indicator of the crash, and/or move plugins back one-by-one until the crash occurs and you identify which plugin it is. Try reaching out to the plugin developer on the AlliedMods forum https://forums.alliedmods.net.
-
-# Troubleshoot using the process of elimination
-- One of the best ways to troubleshoot a problem is through the process of elimination: eliminate variables one-by-one until the problem no longer occurs
-- Right-click on the server and go to `Troubleshoot` and you will see several options; if you can't figure out the problem with your game server, try one of those options
-- Although seDirector helps you manage Source-engine game servers, we are not the developers of Source-engine or `srcds.exe`, so assistance on here is usually limited seDirector-related questions
-- If you have an issue with your game server, please right-click on the server and go to  `Troubleshoot > Run server without seDirector`
-- If you still have the **same** problem *after* running that, then the problem is **not** with seDirector. If that's the case, then although some of the community members may join in to help assist, the problem is technically unrelated to seDirector itself, and you may find a quicker answer on the SourceMod forum https://forums.alliedmods.net, Reddit, or other forum sites
 
 # Support / Reporting Bugs
 Please use the [#support](https://sedirector.net/support) channel on our Discord server to first to make sure the bug is happening for others. If everyone else is experiencing the same issue then please report it here in [#report-bugs](https://sedirector.net/bugs).
