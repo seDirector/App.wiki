@@ -45,7 +45,7 @@
 - If your server runs *without* seDirector (last option in `Troubleshooting` menu), then the issue is **NOT** with seDirector.
 - **Note:** seDirector does not make `srcds.exe`, any other games, or SourceMod/Metamod, we just provide the software to make it easy to manage your game server. :blush:
 - If your server works without addons, the problem is within one of the addons itself like SourceMod/Metamod. Most of the time when a server crashes it is due to a SourceMod plugin, or SourceMod/Metamod needing to be updated to a newer version.
-- Temporarily move your SourceMod plugins to another folder and run the server. If your server doesn't crash, it's a plugin issue. Look in your server's window for any indicator of the crash, and/or move plugins back one-by-one until the crash occurs and you identify which plugin it is. Try reaching out to the plugin developer on the AlliedMods forum https://forums.alliedmods.net.
+- Temporarily move your SourceMod plugins to another folder and run the server. If your server doesn't crash, it's a plugin issue. Look in your server's window for any indicator of the crash, and/or move plugins back one-by-one until the crash occurs and you identify which plugin it is. Try reaching out to the plugin developer on the [AlliedMods forum](https://forums.alliedmods.net).
 
 # Support / Reporting Bugs
 Please use the [#support](https://sedirector.net/support) channel on our Discord server to first to make sure the bug is happening for others. If everyone else is experiencing the same issue then please report it here in [#report-bugs](https://sedirector.net/bugs).
