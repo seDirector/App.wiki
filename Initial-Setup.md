@@ -94,7 +94,7 @@ A little explanation of the boxes and data to fill.
 
 ## Steam Login
 
-Steam login is optional for all games except for Alien Swarm, Counter-Strike 2, and Dota 2. Also, we recommend disabling the option "Enter Steam Guard code at each logon" inside Steam account settings, because automatic updates and server creation will not work for games that require a login.
+Steam login is _optional_ for all games, _except_ for Alien Swarm, Counter-Strike 2, and Dota 2. Also, we recommend disabling the option "Enter Steam Guard code at each logon" inside Steam account settings, because automatic updates and server creation will not work for games that require a login.
 
 - Username = The username of your Steam account (Open steam Library or Store if installed, click on your Gamertag and look at Account details).
 
