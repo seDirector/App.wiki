@@ -94,8 +94,7 @@ A little explanation of the boxes and data to fill.
 
 ## Steam Login
 
-Steam login is optional. Most games will update without having to login, but some games require a login. If you try to update a game and it fails for some reason, add your credentials. 
-We recommend to disable the "Enter Steam Guard Code at each logon", because automatic updates and server creation will not work for the following games (Alien Swarm, Counter-Strike: 2 & Dota 2).
+Steam login is optional for all games except for Alien Swarm, Counter-Strike 2, and Dota 2. Also, we recommend disabling the option "Enter Steam Guard code at each logon" inside Steam account settings, because automatic updates and server creation will not work for games that require a login.
 
 - Username = The username of your Steam account (Open steam Library or Store if installed, click on your Gamertag and look at Account details).
 
