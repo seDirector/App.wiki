@@ -5,7 +5,7 @@
 - Although seDirector helps you manage Source-engine game servers, we are not the developers of Source Engine or `srcds.exe`.
 - Right-click on the server and go to `Troubleshoot` and you will see several options; if you can't figure out the problem with your game server, try one of those options.
 - If you have an issue with your game server, please right-click on the server and go to  `Troubleshoot > Run server without seDirector`
-- **For any problem:** If you still have the **same** problem when performing the task outside of seDirector, then the problem is **not** with seDirector. If that's the case, then although some of the community members may join in to help assist, the problem is technically unrelated to seDirector itself, and you may find a quicker answer on the [SourceMod forum](https://forums.alliedmods.net), Reddit, or other forum sites.
+- **For any problem:** If you still have the **same** problem when performing the task outside of seDirector, then the problem is **not** with seDirector. If that's the case, then although some of the community members may join in to help assist, the problem is technically unrelated to seDirector itself, and you may find a quicker answer on the [SourceMod forum](https://forums.alliedmods.net), [Reddit](https://reddit.com), or other forum sites.
 
 # Most Common Fixes
 - Restart Windows
