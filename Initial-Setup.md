@@ -24,7 +24,7 @@ Not compatible with Windows 8, Server 2012, or lower.
 
 *You don't have to create an account to use seDirector, it's free. The Pro edition gives you access to additional features like the Discord Bot, API, running a script/exe on server events, and more. You can view the differences between Free and Pro editions by clicking `Compare Free vs Pro` in seDirector.
 
-# Installing seDirector
+## Installing seDirector
 
 Once downloaded you will have to install it by choosing the path where to install seDirector and also by clicking `I agree to the license terms and conditions` 
 
@@ -42,7 +42,7 @@ And you can click on `Finish` at the right bottom corner and the installer will 
 
 That was how to install **seDirector**.
 
-# Launching seDirector for the first time and configuring it
+## Launching seDirector for the first time and configuring it
 
 Now launch seDirector and when the Admin UAC is prompt click `Yes`.
 
