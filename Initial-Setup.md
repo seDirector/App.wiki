@@ -95,7 +95,7 @@ A little explanation of the boxes and data to fill.
 **Steam Login**
 
 Steam login is optional. Most games will update without having to login, but some games require a login. If you try to update a game and it fails for some reason, add your credentials. 
-**If you have enabled the option to enter a Steam Guard Code at each logon it will be prompted if you want to update a game which require you to login with your steam account, even after you already added your steam account into seDirector's options.**
+**If you have enabled the option to enter a Steam Guard Code at each logon you will be prompted to enter the 2FA code if you want to update a game (Alien Swarm, Counter-Strike: 2 & Dota 2) even after you already added your steam account into seDirector's options.**
 
 - Username = The username of your Steam account (Open steam Library or Store if installed, click on your Gamertag and look at Account details).
 
