@@ -67,9 +67,10 @@ When you start seDirector for the first time, you need to specify 2 things:
 - For CS:GO servers, please read the instructions in the `Automation` tab
 
 # New to game server administration?
-- We recommend following a dedicated server tutorial before you begin so you understand the basics of how to manage a game server. This includes things like configuring `server.cfg`, server hostname, port forwarding, making the server publicly accessible, etc. Here's an example tutorial: https://bit.ly/dedicated-server-tutorial (you can skip the parts that seDirector handles automatically like obtaining server files and creating bat files)
+- We recommend following a dedicated server tutorial before you begin so you understand the basics of how to manage a game server. This includes things like configuring `server.cfg`, server hostname, port forwarding, making the server publicly accessible, etc.
+	- [Example tutorial](https://bit.ly/dedicated-server-tutorial). You can skip the parts that seDirector handles automatically like obtaining server files and creating bat files.
 - When you right-click on a server and go to `Show/Hide`, that will show you the `server console` of the game server. If you go to console while in-game, that's the `in-game console`. Some commands will only work in the server console, and some commands will only work in the in-game console. For example, `meta version` will check if Metamod is loaded and its version, `sm plugins` will check which SourceMod plugins are loaded, etc. Those commands won't work in-game, unless you use `rcon`. Conversely, `sm_admin`  will only work in-game since it displays the admin menu of SourceMod.
-- When installing SourceMod for the first time, you will need to configure your admins, otherwise it will say "You do not have access to this command". When it comes to SourceMod, the SourceMod Wiki is helpful https://bit.ly/sourcemod-admins as well as the SourceMod forums https://forums.alliedmods.net
+- When installing SourceMod for the first time, you will need to configure your admins, otherwise it will say `You do not have access to this command`. When it comes to SourceMod, the [SourceMod Wiki](https://bit.ly/sourcemod-admins) is helpful as well as the [SourceMod forums](https://forums.alliedmods.net).
 - You must have a user profile running at all times while seDirector is running. If you sign off of the computer, it will close seDirector.
 
 # Troubleshooting / Support
