@@ -51,6 +51,6 @@
 [![Server Troubleshooting Flowchart](https://github.com/seDirector/App/assets/49938263/5d19f030-e9b7-4d73-9b52-1d5d32af550e)](https://mermaid.live/view#pako:eNptlEtz2jAQx7_KVpdeCENIeDkz7SRxQgiBtKE9tIaDYi2gidAykkxCCd-9sszDncYHP6Tf_vcpb1hKAlnEZoYv5_AjvhhrgMtkhGaFBjQ5MJnWUs8mcHLyBa6Sp0zDq3RzyhxYjKXB1JGZBLurwFwHxhYKHrNSYAk9WHMhSNvC8jpYxpuY0IJ08Erm5es2bMX51vsvtO9wk4xogW7uwwkqJdUqdAkcQSxtSkaA90NL1MA19KzNcFLSGtI73CY999kC38e5NPSscFGFa9JO6gxzMWlJcbezvQ0hdsvJfZRJN2B3H2Vyd8ykl1zmNt6Dj60CSr6gWsNSZTPpFzWMKDMpDkgUor0gep8MaIXAldqTU6m8F64FGFQ80-m84O8D3_8oiP4xiIfkUSPQFNwcd4qetuFTHov2EMQGecQHirzh8zp_FMwgMMPNz6XwBdthFRD_-x8e_T8mXSLxaVJaz1vzLcl7wFO3z1LgCpXv5m7K-gfye2keUFkshqLcjbsD-5SEOdjPTeifdBbVtCCfQgaj0N6syCKv64orGT58DGYdCj65YBW2QLPgUviTs8mtx8wXbYFjFvlXgVOeKTdmY731KM8cjdY6ZZEzvtmsUI8l92du8e_ijZB-llk05T6bCltyzaINe2NRq35ebbbq7Xa71Txr1jsVtmbRWbVz3unUG51mo13zt8a2wv4Qec3Tam13tU9btVqrWQ9iv8Nm4RCDq0Fx-sNPYPsXhgxU3g)
 
 # Support / Reporting Bugs
-Please use the [#support](https://sedirector.net/support) channel on our Discord server to first to make sure the bug is happening for others. If everyone else is experiencing the same issue then please report it here in [#report-bugs](https://sedirector.net/bugs).
+Please use the [#support](https://sedirector.net/support) channel on our Discord server to first to make sure the bug is happening for others. If everyone else is experiencing the same issue then please create a new [Issue](https://sedirector.net/bugs).
 
 **Bug tracker:** https://sedirector.net/bugtracker
