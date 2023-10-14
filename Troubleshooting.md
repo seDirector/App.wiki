@@ -15,7 +15,6 @@
 - Run `DISM /Online /Cleanup-Image /RestoreHealth` to ensure the system file health is completely normal
 - Update SourceMod and Metamod
 - Update the SourceMod plugins
-- Make sure you have full permissions to the server directory
 
 # Players/Map Not Updating
 - Make sure you have the seDirector plugin installed, as it it required for this feature to work.
