@@ -59,7 +59,7 @@ There is a problem with this Windows Installer package. A DLL required for this 
 
 That is not an seDirector error, but an issue with Windows Installer or Windows itself.
 
-To resolve, let's unregister and re-register Windows installer.
+**To resolve, let's unregister and re-register Windows installer.**
 1. Open **Command Prompt** as **Administrator**
 2. Type `msiexec /unreg` and press enter
 3. Type `msiexec /regserver` and press enter
