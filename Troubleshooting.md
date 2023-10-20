@@ -11,8 +11,8 @@
 - Restart Windows
 - Update Windows to the latest updates
 - Update .NET Framework to the latest (seDirector uses [.NET Framework 4.7.2](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net472-offline-installer))
-- Run `sfc /scannow` to ensure no Windows file corruption
-- Run `DISM /Online /Cleanup-Image /RestoreHealth` to ensure the system file health is completely normal
+- Run `sfc /scannow` to ensure no Windows file corruption (restart computer after running)
+- Run `DISM /Online /Cleanup-Image /RestoreHealth` to ensure the system file health is completely normal (restart computer after running)
 - Update SourceMod and Metamod
 - Update the SourceMod plugins
 
