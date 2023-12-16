@@ -67,6 +67,36 @@ When you start seDirector for the first time, you need to specify 2 things:
 - For Garry's Mod, simply install the plugin, no addon is required
 - For CS:GO servers, please read the instructions in the `Automation` tab
 
+# BZ2 Compression
+- seDirector supports BZ2 compression of maps, sounds, materials, models, and resources
+- BZ2 compression runs every time you start the server or can be run manually
+- BZ2 files are created in the same folder
+- In order to use BZ2 compression, you must have `Automatically compress uncompressed server content on server start` enabled on the `Optimization` tab of the server properties
+- BZ2 compression occurs on all [supported file extensions](#supported-file-extensions) except for stock maps
+	- Players already have all stock maps when they install/update the game, so there's no need to compress these
+	- Stock map lists are built-in to seDirector and are usually updated every few months
+	- In the near future, all stock sounds, materials, models, and resources, will also be excluded from BZ2 compression with [Issue #82](https://github.com/seDirector/App/issues/82)—at the moment only stock maps are excluded
+- If you get a *new/different* version of a file (map/sound/material/etc) and it uses the *same filename*, you will need to delete the associated BZ2 file in order for seDirector to compress the changed file
+	- In short: once a BZ2 file has been created it will not be overwritten, but this may change with [Issue #81](https://github.com/seDirector/App/issues/81)
+
+### Supported File Extensions
+| Category  | File Extensions     |
+|-----------|----------------|
+| Maps      | bsp, vpk, nav  |
+| Sounds     | mp3, wav       |
+| Materials | png, vmt, vtf  |
+| Models    | vtx, vvd, phy, mdl |
+| Resources | ttf            |
+
+# FTP/SFTP Sync
+- seDirector supports the ability to mirror your local folders to a remote server via FTP/SFTP
+- Only BZ2 files will be mirrored to the remote server; other files will *not* be copied or deleted
+- BZ2 files that exist on the remote server that do not exist locally *will* be deleted
+	- In short: if you use this feature, don't bother uploading any BZ2 files yourself as they will be deleted when synced
+- FTP/SFTP sync runs every time you start the server or can be run manually
+- In order to use FTP/SFTP sync, you must have `Enable FTP/SFTP Synchronization` enabled on the `Optimization` tab of the server properties
+
+
 # New to game server administration?
 - We recommend following a dedicated server tutorial before you begin so you understand the basics of how to manage a game server. This includes things like configuring `server.cfg`, server hostname, port forwarding, making the server publicly accessible, etc.
 	- [Example tutorial](https://bit.ly/dedicated-server-tutorial). You can skip the parts that seDirector handles automatically like obtaining server files and creating bat files.
