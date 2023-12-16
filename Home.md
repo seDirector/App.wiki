@@ -18,6 +18,7 @@ Right now, the following games are supported. In Q4 2023 we plan on releasing [g
 - Alien Swarm: Reactive Drop
 - Counter-Strike: Global Offensive
 - Counter-Strike: Source
+- Counter-Strike 2
 - Day of Defeat: Source
 - D.I.P.R.I.P. Warm Up
 - Garry's Mod
