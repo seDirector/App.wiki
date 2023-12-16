@@ -75,9 +75,9 @@ When you start seDirector for the first time, you need to specify 2 things:
 - BZ2 compression occurs on all [supported file extensions](#supported-file-extensions) except for stock maps
 	- Players already have all stock maps when they install/update the game, so there's no need to compress these
 	- Stock map lists are built-in to seDirector and are usually updated every few months
-	- In the near future, all stock sounds, materials, models, and resources, will also be excluded from BZ2 compression with [Issue #82](https://github.com/seDirector/App/issues/82)—at the moment only stock maps are excluded
+	- In the near future, all stock sounds, materials, models, and resources, will also be excluded from BZ2 compression with [Issue #82](https://github.com/seDirector/App/issues/82) — at the moment only stock maps are excluded
 - If you get a *new/different* version of a file (map/sound/material/etc) and it uses the *same filename*, you will need to delete the associated BZ2 file in order for seDirector to compress the changed file
-	- In short: once a BZ2 file has been created it will not be overwritten, but this may change with [Issue #81](https://github.com/seDirector/App/issues/81)
+	- **In short:** once a BZ2 file has been created, it will not be overwritten or replaced by a newer version — this may change with [Issue #81](https://github.com/seDirector/App/issues/81)
 
 ### Supported File Extensions
 | Category  | File Extensions     |
