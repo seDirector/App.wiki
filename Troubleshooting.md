@@ -24,7 +24,7 @@
 - Try the above first
 - Log into Windows locally, whether by having the computer automatically log in and locking, or by using a direct remote access program like TeamViewer (non-RDP)
 - In the past, RDP has had a bug where if you restart the computer, then log in to RDP, seDirector may freeze, but if you have the computer log in automatically, or if you log in through TeamViewer **first**, and then log in through RDP after you've already logged into the user profile, seDirector doesn't freeze. This is due to some glitch in the way RDP works. We haven't seen this happen in years, but it may still affect some computers.
-- You may try disabling WDDM graphics display driver for Remote Desktop Connection` through [Group Policy](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.TerminalServer::TS_SERVER_WDDM_GRAPHICS_DRIVER) or the [registry](https://community.spiceworks.com/topic/2318824-windows-10-v21h1-and-rdp-wddm-bug).
+- You may try disabling `WDDM graphics display driver for Remote Desktop Connection` through [Group Policy](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.TerminalServer::TS_SERVER_WDDM_GRAPHICS_DRIVER) or the [registry](https://community.spiceworks.com/topic/2318824-windows-10-v21h1-and-rdp-wddm-bug).
 - And also make sure you don't have any session limits enabled in Group Policy for Remote Desktop Services
 - Ideally, you want to port forward the RDP port for TCP and UDP ports, as that is the fastest connection rather than just TCP
 
