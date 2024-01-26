@@ -1,3 +1,4 @@
+
 # Info
 
 **seDirector** is a game server management application with a focus on Source Engine based games.
@@ -88,14 +89,30 @@ When you start seDirector for the first time, you need to specify 2 things:
 | Models    | vtx, vvd, phy, mdl |
 | Resources | ttf            |
 
-# FTP/SFTP Sync
-- seDirector supports the ability to mirror your local folders to a remote server via FTP/SFTP
-- Only BZ2 files will be mirrored to the remote server; other files will *not* be copied or deleted
-- BZ2 files that exist on the remote server that do not exist locally *will* be deleted
-	- In short: if you use this feature, don't bother uploading any BZ2 files yourself as they will be deleted when synced
-- FTP/SFTP sync runs every time you start the server or can be run manually
-- In order to use FTP/SFTP sync, you must have `Enable FTP/SFTP Synchronization` enabled on the `Optimization` tab of the server properties
+# FTP/SFTP/Local Sync
 
+- seDirector syncs (mirrors) your game **resources** like maps and sounds:
+  - Use **Local Sync** to copy to a directory on the same system or network. Where "remote server" is mentioned below, you can think of "destination folder" instead.
+  - Use **FTP/SFTP Sync** for copying to a remote server.
+
+- Rules for syncing:
+  - Only `BZ2` files are synced, keeping the structure of folders like maps, sounds, etc.
+  - **All other files and folders will be deleted** from the destination.
+  - Don't manually copy files to the destination; they'll be removed if not in your game directories.
+
+- When syncing happens:
+  - Syncing occurs automatically every time you  `Start` the server.
+  - You can manually trigger it by running these in order:
+	  - `Run BZ2 Compression`
+	  - `Run FTP/SFTP/Local Sync`
+
+- How to enable sync features:
+	- Local Sync
+		- Open the server properties, `Optimization` tab.
+		- Check `Enable Directory Synchronization`.
+	- FTP/SFTP Sync
+		- Open the server properties, `Optimization` tab.
+		- Check `Enable FTP/SFTP Synchronization` .
 
 # New to game server administration?
 - We recommend following a dedicated server tutorial before you begin so you understand the basics of how to manage a game server. This includes things like configuring `server.cfg`, server hostname, port forwarding, making the server publicly accessible, etc.
@@ -103,9 +120,6 @@ When you start seDirector for the first time, you need to specify 2 things:
 - When you right-click on a server and go to `Show/Hide`, that will show you the `server console` of the game server. If you go to console while in-game, that's the `in-game console`. Some commands will only work in the server console, and some commands will only work in the in-game console. For example, `meta version` will check if Metamod is loaded and its version, `sm plugins` will check which SourceMod plugins are loaded, etc. Those commands won't work in-game, unless you use `rcon`. Conversely, `sm_admin`  will only work in-game since it displays the admin menu of SourceMod.
 - When installing SourceMod for the first time, you will need to configure your admins, otherwise it will say `You do not have access to this command`. When it comes to SourceMod, the [SourceMod Wiki](https://bit.ly/sourcemod-admins) is helpful as well as the [SourceMod forums](https://forums.alliedmods.net).
 - You must have a user profile running at all times while seDirector is running. If you sign off of the computer, it will close seDirector.
-
-# Troubleshooting / Support
-See the Troubleshooting section on [this page](https://github.com/seDirector/App/wiki/Troubleshooting).
 
 # Sharing Folders Between Game Servers
 
@@ -115,3 +129,6 @@ In the future, we may be able to come up with a workaround that can uniquely ide
 
 # API Tutorial
 See the API Tutorial on [this page](https://github.com/seDirector/App/wiki/API-Tutorial).
+
+# Troubleshooting / Support
+See the Troubleshooting section on [this page](https://github.com/seDirector/App/wiki/Troubleshooting).
