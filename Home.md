@@ -97,7 +97,7 @@ When you start seDirector for the first time, you need to specify 2 things:
   - Use **FTP/SFTP Sync** for copying to a remote server.
 
 - Rules for syncing:
-  - Only `BZ2` files are synced, keeping the structure of folders like maps, sounds, etc.
+  - Only `BZ2` and [other supported files](https://github.com/seDirector/App/wiki#supported-file-extensions) are synced, keeping the structure of folders like maps, sounds, etc.
   - **All other files and folders will be deleted** from the destination.
   - Don't manually copy files to the destination; they'll be removed if not in your game directories.
 
