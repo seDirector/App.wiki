@@ -10,7 +10,7 @@
 # Most Common Fixes
 - Restart Windows
 - Update Windows to the latest updates
-- Update .NET Framework to the latest (seDirector uses [.NET Framework 4.7.2](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net472-offline-installer))
+- Update .NET Framework to the [latest version](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
 - Run `sfc /scannow` to ensure no Windows file corruption (restart computer after running)
 - Run `DISM /Online /Cleanup-Image /RestoreHealth` to ensure the system file health is completely normal (restart computer after running)
 - Update SourceMod and Metamod
@@ -21,12 +21,17 @@
 - Check the server properties > Automation tab.
 
 # RDP / Freezing Issues
-- Try the above first
+- Make sure to read the the [Most Common Fixes](#most-common-fixes) section.
 - Log into Windows locally, whether by having the computer automatically log in and locking, or by using a direct remote access program like TeamViewer (non-RDP)
 - In the past, RDP has had a bug where if you restart the computer, then log in to RDP, seDirector may freeze, but if you have the computer log in automatically, or if you log in through TeamViewer **first**, and then log in through RDP after you've already logged into the user profile, seDirector doesn't freeze. This is due to some glitch in the way RDP works. We haven't seen this happen in years, but it may still affect some computers.
 - You may try disabling `WDDM graphics display driver for Remote Desktop Connection` through [Group Policy](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.TerminalServer::TS_SERVER_WDDM_GRAPHICS_DRIVER) or the [registry](https://community.spiceworks.com/topic/2318824-windows-10-v21h1-and-rdp-wddm-bug).
 - And also make sure you don't have any session limits enabled in Group Policy for Remote Desktop Services
 - Ideally, you want to port forward the RDP port for TCP and UDP ports, as that is the fastest connection rather than just TCP
+- If all else fails, try this
+- Close seDirector on the **server**, then run this command in PowerShell on the **client** machine (any computers you're connecting **from**, not the server) then restart your computer:
+```
+reg add "HKLM\software\policies\microsoft\windows nt\Terminal Services\Client" /v fClientDisableUDP /d 1 /t REG_DWORD
+```
 
 # Freezing When Opening seDirector
 - Try pinging `google.com`. If you do not get a reply from Google but you get a reply from other websites, put a check on the option in `Tools > Options` that says `Use Baidu instead of Google to check for Internet connectivity`.
