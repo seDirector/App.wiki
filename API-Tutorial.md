@@ -3,6 +3,10 @@
 
 This guide will walk you through various endpoints and how to use them.
 
+# Coming Soon
+
+We're working on a web panel that can be integrated with seDirector's API. More to come in the future!
+
 # Prerequisites
 
 - **API Key**: 
