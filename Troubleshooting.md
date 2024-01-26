@@ -20,16 +20,15 @@
 - Make sure you have the seDirector plugin installed, as it it required for this feature to work.
 - Check the server properties > Automation tab.
 
-
 # RDP / Freezing Issues
 Close completely out of seDirector, apply the fix, then open seDirector, disconnect, the reconnect. Try this after each possible solution (you don't need to do all of them).
-- Make sure to read the the [Most Common Fixes](#most-common-fixes) section.
 - Disable `Smart Cards` under `Local Resources` > `More`  (believe it or not this fixes a lot of things)
 - Disable animations by enabling the performance settings:
 	- Press `Win+R` and type `sysdm.cpl` and press Enter
 	- Click `Advanced`
 	- Click `Settings` under `Performance`
 	- Click `Adjust for best performance`, click `OK`, `OK`
+- Make sure to read the the [Most Common Fixes](#most-common-fixes) section.
 - Disable the `WDDM graphics display driver for Remote Desktop Connection` by using this command in PowerShell:
 ```powershell
 reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services" /v "fEnableWddmDriver" /t REG_DWORD /d 0 /f
