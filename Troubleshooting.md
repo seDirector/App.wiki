@@ -20,22 +20,29 @@
 - Make sure you have the seDirector plugin installed, as it it required for this feature to work.
 - Check the server properties > Automation tab.
 
+
 # RDP / Freezing Issues
+Close completely out of seDirector, apply the fix, then open seDirector, disconnect, the reconnect. Try this after each possible solution (you don't need to do all of them).
 - Make sure to read the the [Most Common Fixes](#most-common-fixes) section.
-- Log into Windows locally, whether by having the computer automatically log in and locking, or by using a direct remote access program like TeamViewer (non-RDP)
-- In the past, RDP has had a bug where if you restart the computer, then log in to RDP, seDirector may freeze, but if you have the computer log in automatically, or if you log in through TeamViewer **first**, and then log in through RDP after you've already logged into the user profile, seDirector doesn't freeze. This is due to some glitch in the way RDP works. We haven't seen this happen in years, but it may still affect some computers.
-- You may try disabling `WDDM graphics display driver for Remote Desktop Connection` through [Group Policy](https://admx.help/?Category=Windows_10_2016&Policy=Microsoft.Policies.TerminalServer::TS_SERVER_WDDM_GRAPHICS_DRIVER) or the [registry](https://community.spiceworks.com/topic/2318824-windows-10-v21h1-and-rdp-wddm-bug) by using this command:
+- Disable `Smart Cards` under `Local Resources` > `More`  (believe it or not this fixes a lot of things)
+- Disable animations by enabling the performance settings:
+	- Press `Win+R` and type `sysdm.cpl` and press Enter
+	- Click `Advanced`
+	- Click `Settings` under `Performance`
+	- Click `Adjust for best performance`, click `OK`, `OK`
+- Disable the `WDDM graphics display driver for Remote Desktop Connection` by using this command in PowerShell:
 ```powershell
 reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services" /v "fEnableWddmDriver" /t REG_DWORD /d 0 /f
 ```
-- And also make sure you don't have any session limits enabled in Group Policy for Remote Desktop Services
+- If your rent your server from another company and you didn't install Windows yourself, make sure there are no [RDP session limits](https://www.thewindowsclub.com/increase-the-number-of-remote-desktop-connections-in-windows-10) imposed in Group Policy
 - Ideally, you want to port forward the RDP port for TCP and UDP ports, as that is the fastest connection rather than just TCP
-- If all else fails, try this: Close seDirector on the **server**, then run this command in PowerShell on the **client** machine (any computers you're connecting **from**, not the server) then restart your computer, then open seDirector on the server again:
+- If all else fails, disable UDP: Run this command in PowerShell on the **client** machine (any computers you're connecting **from**, not the server) then restart your computer, then open seDirector on the server again:
 ```powershell
 reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services\Client" /v fClientDisableUDP /d 1 /t REG_DWORD
 ```
 
 # Freezing When Opening seDirector
+- Are you using RDP? See above. If it happens locally, continue reading...
 - Try pinging `google.com`. If you do not get a reply from Google but you get a reply from other websites, put a check on the option in `Tools > Options` that says `Use Baidu instead of Google to check for Internet connectivity`.
 - If you still have issues, create a new empty text file in `C:\Program Files\seDirector` with a filename of `no.ping`. This may cause other problems, so only do this as a last resort.
 
