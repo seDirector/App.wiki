@@ -1,3 +1,6 @@
+> [!NOTE]
+> The [Pro edition](https://github.com/seDirector/App/wiki/Pro-Edition) of seDirector is required to use the API.
+
 This guide will walk you through various endpoints and how to use them.
 
 # Prerequisites
