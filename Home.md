@@ -1,4 +1,5 @@
 
+
 # Info
 
 **seDirector** is a game server management application with a focus on Source Engine based games.
@@ -92,7 +93,7 @@ When you start seDirector for the first time, you need to specify 2 things:
 # FTP/SFTP/Local Sync
 
 - seDirector syncs (mirrors) your game **resources** like maps and sounds:
-  - Use **Local Sync** to copy to a directory on the same system or network. Where "remote server" is mentioned below, you can think of "destination folder" instead.
+  - Use **Local Sync** to copy to a directory on the same system or network.
   - Use **FTP/SFTP Sync** for copying to a remote server.
 
 - Rules for syncing:
