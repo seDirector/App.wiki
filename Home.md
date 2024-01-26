@@ -107,5 +107,11 @@ When you start seDirector for the first time, you need to specify 2 things:
 # Troubleshooting / Support
 See the Troubleshooting section on [this page](https://github.com/seDirector/App/wiki/Troubleshooting).
 
+# Sharing Folders Between Game Servers
+
+Currently, you must create a separate folder for each game. The reasons for this are discussed in detail on [issue #63](https://github.com/seDirector/App/issues/63). Although we whole heartedly agree in saving space if possible, various issues can arise when sharing files between game servers. Text-based and other CFG files aren't a big deal, but other files can interfere with the file handles in the `srcds.exe` process.
+
+In the future, we may be able to come up with a workaround that can uniquely identify resources that are shared vs unshared by processes, then create some type of file synchronization, but this is a long-term goal that cannot be easily achieved due to the ever-changing nature of games.
+
 # API Tutorial
 See the API Tutorial on [this page](https://github.com/seDirector/App/wiki/API-Tutorial).
