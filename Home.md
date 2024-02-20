@@ -119,6 +119,7 @@ When you start seDirector for the first time, you need to specify 2 things:
 - When you right-click on a server and go to `Show/Hide`, that will show you the `server console` of the game server. If you go to console while in-game, that's the `in-game console`. Some commands will only work in the server console, and some commands will only work in the in-game console. For example, `meta version` will check if Metamod is loaded and its version, `sm plugins` will check which SourceMod plugins are loaded, etc. Those commands won't work in-game, unless you use `rcon`. Conversely, `sm_admin`  will only work in-game since it displays the admin menu of SourceMod.
 - When installing SourceMod for the first time, you will need to configure your admins, otherwise it will say `You do not have access to this command`. When it comes to SourceMod, the [SourceMod Wiki](https://bit.ly/sourcemod-admins) is helpful as well as the [SourceMod forums](https://forums.alliedmods.net).
 - You must have a user profile running at all times while seDirector is running. If you sign off of the computer, it will close seDirector.
+- To ensure your game server is accessible, you might have to tweak your Windows Firewall settings and adjust your router's port forwarding. For Windows Firewall, simply add an `Inbound Rule` for `srcds.exe`. On your router, set up a port forwarding rule to allow TCP/UDP traffic on the game server's port.
 
 # Sharing Folders Between Game Servers
 
