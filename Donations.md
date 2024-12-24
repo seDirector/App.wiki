@@ -1,4 +1,4 @@
-![thankyou](https://github.com/user-attachments/assets/9583eb9b-03d8-4476-852c-ed8363a5e4e2)
+![thankyou](https://github.com/user-attachments/assets/fc619068-5eb1-4113-89e2-e6501d9412b2)
 
 seDirector is not a large company. 🌟 Our team is made up of a dedicated core of three people, supported by around a dozen volunteer translators. While most features are free and a Pro version is available, some users may prefer to support us through one-time contributions instead of subscribing.
 
